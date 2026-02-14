@@ -1,0 +1,27 @@
+{
+    "project_name": "My Bedrock Agent",
+    "project_slug": "{{ cookiecutter.project_name }}",
+    "agent_name": "{{ cookiecutter.project_name.lower().replace(' ', '_').replace('-', '_') }}",
+    "model_id": "us.anthropic.claude-3-5-sonnet-20241022-v2:0",
+    "region": "us-east-1",
+    "description": "A Bedrock Agent project",
+    "_tools_path": "./tools",
+    "_instruction_path": "./instruction_agent.txt",
+    "create_venv": [
+        "yes",
+        "no"
+    ],
+    "__prompts__": {
+        "project_name": "Nombre comercial del proyecto (ej: My Awesome Agent)",
+        "project_slug": "Nombre de la carpeta - [Enter para usar el nombre del proyecto]",
+        "agent_name": "Nombre único del agente en AWS (use snake_case)",
+        "model_id": "ID del modelo de Bedrock (ej: us.amazon.nova-2-lite-v1:0)",
+        "region": "Región de AWS para el despliegue",
+        "description": "Breve descripción de lo que hace el agente",
+        "create_venv": "¿Deseas crear y configurar un entorno virtual (uv sync) automáticamente?"
+    },
+    "_copy_without_render": [
+        "sdk/*",
+        "tools/*"
+    ]
+}

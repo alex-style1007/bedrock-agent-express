@@ -1,0 +1,25 @@
+[project]
+name = "{{ cookiecutter.project_name.lower().replace(' ', '-') }}"
+version = "0.1.0"
+description = "{{ cookiecutter.description }}"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "bedrock-agentcore>=1.0.6",
+    "bedrock-agentcore-starter-toolkit>=0.1.34",
+    "boto3>=1.42.49",
+    "opentelemetry-instrumentation>=0.60b1",
+    "strands-agents==1.26.0",
+    "strands-agents-tools==0.2.17",
+    "aws-opentelemetry-distro>=0.12.2", # Explicitly requested in original Dockerfile
+    # Add other key libraries used in tools/utils.py
+    "requests",
+    "pillow",
+    "pydantic>=2.0.0",
+]
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["sdk", "tools"]
