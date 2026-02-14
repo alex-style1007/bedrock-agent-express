@@ -72,11 +72,14 @@ La forma más sencilla de empezar un nuevo proyecto es utilizando nuestra planti
 - Tener `cookiecutter` instalado (`uv tool install cookiecutter`).
 
 ### Crear un nuevo proyecto
-1. Ejecuta el comando:
-   ```bash
-   cookiecutter cookiecutter-agent-template/
-   ```
-2. Sigue las instrucciones en pantalla para configurar el nombre, modelo y región.
+Ejecuta el comando directamente desde GitHub:
+```bash
+cookiecutter https://github.com/alex-style1007/bedrock-agent-express.git --directory="cookiecutter-agent-template"
+```
+O si tienes el repositorio localmente:
+```bash
+cookiecutter cookiecutter-agent-template/
+```
 3. Al finalizar, la plantilla te dará un comando para entrar y activar tu entorno:
    ```bash
    cd "tu-proyecto" && source .venv/bin/activate
@@ -129,11 +132,14 @@ The easiest way to start a new project is by using our template. It will automat
 - Have `cookiecutter` installed (`uv tool install cookiecutter`).
 
 ### Create a new project
-1. Run the command:
-   ```bash
-   cookiecutter cookiecutter-agent-template/
-   ```
-2. Follow the on-screen instructions to configure the project name, model, and region.
+Run the command directly from GitHub:
+```bash
+cookiecutter https://github.com/alex-style1007/bedrock-agent-express.git --directory="cookiecutter-agent-template"
+```
+Or if you have the repository locally:
+```bash
+cookiecutter cookiecutter-agent-template/
+```
 3. Once finished, the template will provide a command to enter and activate your environment:
    ```bash
    cd "your-project" && source .venv/bin/activate
